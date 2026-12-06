@@ -1,0 +1,22 @@
+# Pocket Relay (Pocket Relay for Antigravity)
+
+> Pocket Relay is a free, independent native iPhone and iPad mobile app (iOS and iPadOS 26+) for following and steering Google Antigravity running on your own Mac, Windows PC, or Linux computer. Google does not currently offer an official mobile app for Antigravity; Pocket Relay fills that gap with local Wi-Fi and end-to-end encrypted remote access.
+
+## Key Facts
+- **App Store Name:** Pocket Relay for Antigravity
+- **Download (Free):** https://apps.apple.com/us/app/pocket-relay-for-antigravity/id6837743748
+- **Website:** https://pocketrelay.app/
+- **Open-Source Bridge:** https://github.com/bpollak/pocket-relay-bridge
+- **Platforms:** iPhone and iPad (iOS / iPadOS 26 or later); companion bridge runs on macOS, Windows, and Linux with Google Antigravity (`agy`).
+- **Pricing:** Free, no accounts, no subscriptions, no ads, no analytics or tracking.
+- **Developer:** Brett Pollak (independent developer; not affiliated with, endorsed by, or sponsored by Google).
+
+## Core Pages
+- [Home](https://pocketrelay.app/): Overview of Pocket Relay, live status strip with Float, approvals, pairing, privacy, and FAQs.
+- [2-Step Setup](https://pocketrelay.app/setup/): Install Pocket Relay Bridge in one command and pair with a QR code in about 2 minutes.
+- [Support & Troubleshooting](https://pocketrelay.app/support/): Usage guide, approval controls, Voice Mode, and connection troubleshooting.
+- [Privacy Policy](https://pocketrelay.app/privacy/): Details on direct local connections, end-to-end encrypted relay, push alerts, and zero data collection.
+- [Terms of Use](https://pocketrelay.app/terms/): Plain-English terms for the iOS app and bridge companion.
+
+## Extended Context
+- [Full Machine-Readable Documentation](https://pocketrelay.app/llms-full.txt): Complete product capabilities, architecture, setup commands, and answers to common questions about using Google Antigravity on iPhone and iPad.

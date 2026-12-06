@@ -1,5 +1,49 @@
 User-agent: *
 Allow: /
 
+# Search & AI/chat grounding crawlers (explicitly allowed for discovery)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 # Site base URL (change here if the site moves)
 Sitemap: https://pocketrelay.app/sitemap.xml
+
+# Machine-readable summary for AI assistants and developer tools
+# https://pocketrelay.app/llms.txt
+# https://pocketrelay.app/llms-full.txt

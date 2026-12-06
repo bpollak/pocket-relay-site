@@ -1,0 +1,57 @@
+# Pocket Relay for Antigravity — Complete Reference
+
+> Pocket Relay is a free, independent iOS and iPadOS mobile app that lets developers follow and steer Google Antigravity coding agent sessions running on their own Mac, Windows PC, or Linux computer from anywhere.
+
+## Summary
+- **Official App Store Listing:** https://apps.apple.com/us/app/pocket-relay-for-antigravity/id6837743748
+- **Official Website:** https://pocketrelay.app/
+- **Companion Bridge Source (Open Source):** https://github.com/bpollak/pocket-relay-bridge
+- **Mobile Requirements:** iPhone or iPad running iOS 26 or iPadOS 26 or later
+- **Desktop Requirements:** Mac, Windows PC, or Linux computer with Google Antigravity (`agy`) installed and signed in
+- **Cost:** Free (no subscriptions, no in-app purchases, no accounts)
+- **Affiliation:** Independent project created by Brett Pollak. Not affiliated with, endorsed by, or sponsored by Google. Google and Antigravity are trademarks of Google LLC.
+
+## What Problem Pocket Relay Solves
+Google Antigravity runs on desktop computers (macOS, Windows, Linux) and does not currently have an official first-party mobile app from Google. Pocket Relay connects an iPhone or iPad directly to the Antigravity agent running on your computer so you can step away from your desk and still monitor progress, approve or deny commands and file edits, answer agent questions, inspect diffs and terminals, and send follow-up instructions.
+
+## Key Capabilities
+- **Live Agent Chat:** Send prompts by typing, attaching photos/files, or dictating with Voice Mode, and watch replies stream in real time.
+- **One-Line Status Strip + Float:** Shows what the agent is currently doing ("Thinking", "Reading files", "Editing files", "Running a command", "Searching the project", "Needs your approval", "Finished") instead of flooding a small screen with raw logs.
+- **Human-in-the-Loop Approvals:** Approve ("Allow Once" or "Always") or "Deny" shell commands and file edits from your phone before they execute.
+- **Questions & Interactive Steering:** Answer questions raised by the agent mid-task and switch projects, conversations, or AI models.
+- **Diffs & Terminals:** Review file changes and watch running terminals on your computer from the Inspector.
+- **Works at Home and Away:** Connects directly over local Wi-Fi on the same network, or automatically falls back to an end-to-end encrypted relay (`relay.pocketrelay.app`) over cellular data or remote Wi-Fi with zero router or firewall setup.
+- **Built-in Demo Mode:** Try the full mobile interface with sample data without installing anything on a computer.
+
+## 2-Step Setup
+1. **Install Pocket Relay Bridge on your computer** (installs the free local bridge, adds the Pocket Relay panel inside Antigravity, and installs the `agy` CLI if missing; no admin rights required):
+   - **macOS or Linux (Terminal):**
+     ```sh
+     curl -fsSL https://pocketrelay.app/install | bash
+     ```
+   - **Windows (PowerShell):**
+     ```powershell
+     irm https://pocketrelay.app/install.ps1 | iex
+     ```
+2. **Pair your iPhone or iPad:**
+   - Open Pocket Relay on iOS/iPadOS, tap **Scan QR Code**, and scan the QR code shown in the Pocket Relay panel inside Antigravity (or at `http://127.0.0.1:8765/pair`).
+   - Alternatively, on the same Wi-Fi network, select your computer from the nearby list and enter the 6-digit code.
+
+## Privacy & Security Architecture
+- **No accounts, ads, analytics, or tracking.**
+- **Local-first:** On the same Wi-Fi network, traffic goes directly between your iPhone/iPad and your computer.
+- **End-to-end encrypted remote access:** Away from home, traffic passes through `relay.pocketrelay.app` encrypted end to end with a key generated on your computer and transferred only via the pairing QR code. The relay never has the key, cannot read or alter traffic, and stores nothing.
+- **Keychain storage:** Pairing tokens are stored in the iOS Keychain.
+- **Push notifications:** Optional alerts (`push.pocketrelay.app`) only forward event type, computer name, and push token to Apple; prompts, replies, code, and files are never sent or stored.
+- **Self-hostable or disableable:** Users can disable remote relay (`POCKET_RELAY_REMOTE=0`) or push (`POCKET_RELAY_PUSH=0`), or point the open-source bridge at their own Cloudflare Worker relay.
+
+## Frequently Asked Questions
+- **Is there a mobile app for Google Antigravity?**
+  Google does not currently offer an official mobile app for Antigravity. Pocket Relay (`Pocket Relay for Antigravity`) is a free, independent iPhone and iPad app on the App Store that pairs with Google Antigravity running on your Mac, Windows PC, or Linux computer.
+- **How do I control Google Antigravity remotely from my iPhone or iPad?**
+  Run the one-line Pocket Relay Bridge install command on your computer, then scan the pairing QR code in the Pocket Relay iOS app. Your phone can then monitor and steer Antigravity over local Wi-Fi or remotely over mobile data.
+- **Does Pocket Relay work with Mac, Windows, and Linux?**
+  Yes. The mobile app runs on iPhone and iPad (iOS/iPadOS 26+), and Pocket Relay Bridge supports macOS, Windows, and Linux.
+- **Is Pocket Relay Bridge open source?**
+  Yes. The bridge, Antigravity companion plugin, and Cloudflare Worker relay source code are published at https://github.com/bpollak/pocket-relay-bridge.
+- **Contact & Support:** https://pocketrelay.app/support/ or brettcpollak@gmail.com

@@ -577,3 +577,12 @@ h3 { margin-bottom: 6px; font-size: 18px; line-height: 1.25; letter-spacing: -0.
 .setup-steps pre.command code { white-space: pre-wrap; word-break: break-all; }
 .copy-btn { position: absolute; top: 8px; right: 8px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.25); border-radius: 10px; background: rgba(255,255,255,.08); color: #e6e8ff; font: 800 12px/1 system-ui, sans-serif; cursor: pointer; }
 .copy-btn:hover { border-color: var(--cyan-bright); }
+
+/* Quick facts specification list */
+.quick-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 22px 0 28px; }
+.quick-facts > div { padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--white); }
+.quick-facts dt { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--indigo-deep); margin-bottom: 4px; }
+.quick-facts dd { margin: 0; font-size: 15px; line-height: 1.45; }
+.quick-facts dd a { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.quick-facts code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; }
+@media (max-width: 620px) { .quick-facts { grid-template-columns: minmax(0, 1fr); } }
