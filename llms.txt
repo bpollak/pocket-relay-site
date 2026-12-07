@@ -4,12 +4,20 @@
 
 ## Key Facts
 - **App Store Name:** Pocket Relay for Antigravity
+- **Current Version:** 1.3.0
 - **Download (Free):** https://apps.apple.com/us/app/pocket-relay-for-antigravity/id6837743748
 - **Website:** https://pocketrelay.app/
 - **Open-Source Bridge:** https://github.com/bpollak/pocket-relay-bridge
 - **Platforms:** iPhone and iPad (iOS / iPadOS 26 or later); companion bridge runs on macOS, Windows, and Linux with Google Antigravity (`agy`).
 - **Pricing:** Free, no accounts, no subscriptions, no ads, no analytics or tracking.
 - **Developer:** Brett Pollak (independent developer; not affiliated with, endorsed by, or sponsored by Google).
+
+## Highlights (v1.3)
+- Rich Markdown tables, syntax-highlighted code blocks with one-tap copy, and quick message actions (copy, read aloud, regenerate, share).
+- Clipboard photo paste, image attachment previews, per-chat drafts, inline dictation, and queued follow-ups while the agent is still running.
+- Detachable scrolling with a jump-to-bottom pill and automatic follow-up replies when background tasks finish between turns.
+- Hands-free Voice Mode with auto-send on pause and spoken replies alongside Float.
+- Edge-swipe sidebar grouped by Needs Attention, Running, and Pinned, plus high-risk confirmation before Always Allow.
 
 ## Core Pages
 - [Home](https://pocketrelay.app/): Overview of Pocket Relay, live status strip with Float, approvals, pairing, privacy, and FAQs.

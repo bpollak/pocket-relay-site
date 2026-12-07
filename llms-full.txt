@@ -1,9 +1,10 @@
-# Pocket Relay for Antigravity — Complete Reference
+# Pocket Relay for Antigravity: Complete Reference
 
 > Pocket Relay is a free, independent iOS and iPadOS mobile app that lets developers follow and steer Google Antigravity coding agent sessions running on their own Mac, Windows PC, or Linux computer from anywhere.
 
 ## Summary
 - **Official App Store Listing:** https://apps.apple.com/us/app/pocket-relay-for-antigravity/id6837743748
+- **Current Version:** 1.3.0
 - **Official Website:** https://pocketrelay.app/
 - **Companion Bridge Source (Open Source):** https://github.com/bpollak/pocket-relay-bridge
 - **Mobile Requirements:** iPhone or iPad running iOS 26 or iPadOS 26 or later
@@ -15,11 +16,14 @@
 Google Antigravity runs on desktop computers (macOS, Windows, Linux) and does not currently have an official first-party mobile app from Google. Pocket Relay connects an iPhone or iPad directly to the Antigravity agent running on your computer so you can step away from your desk and still monitor progress, approve or deny commands and file edits, answer agent questions, inspect diffs and terminals, and send follow-up instructions.
 
 ## Key Capabilities
-- **Live Agent Chat:** Send prompts by typing, attaching photos/files, or dictating with Voice Mode, and watch replies stream in real time.
+- **Rich Live Agent Chat:** Replies stream in real time with Markdown tables, syntax-highlighted code blocks with one-tap copy, and a message action bar to copy, read aloud, regenerate, or share.
+- **Upgraded Composer & Queued Follow-Ups:** Paste photos directly from your clipboard, preview image attachments, save per-chat drafts, dictate inline, and queue your next prompt while the agent is still running.
+- **Detachable Scrolling & Background Follow-Ups:** Scroll up to read while the agent works without getting pulled back down (with a jump-to-bottom pill), and receive follow-up messages automatically when background tasks finish between turns.
 - **One-Line Status Strip + Float:** Shows what the agent is currently doing ("Thinking", "Reading files", "Editing files", "Running a command", "Searching the project", "Needs your approval", "Finished") instead of flooding a small screen with raw logs.
-- **Human-in-the-Loop Approvals:** Approve ("Allow Once" or "Always") or "Deny" shell commands and file edits from your phone before they execute.
-- **Questions & Interactive Steering:** Answer questions raised by the agent mid-task and switch projects, conversations, or AI models.
-- **Diffs & Terminals:** Review file changes and watch running terminals on your computer from the Inspector.
+- **Hands-Free Voice Mode:** Speak and pause to send automatically, with replies read aloud alongside Float.
+- **Human-in-the-Loop Approvals:** Approve ("Allow Once" or "Always") or "Deny" shell commands and file edits from your phone before they execute. High-risk actions ask for confirmation before Always Allow is enabled.
+- **Attention-First Navigation:** Edge-swipe to open the sidebar on iPhone, with chats grouped by Needs Attention, Running, and Pinned.
+- **Diffs, Artifacts & Terminals in the Inspector:** Review file changes with line numbers, inspect artifacts, and watch running terminals without cluttering the conversation stream.
 - **Works at Home and Away:** Connects directly over local Wi-Fi on the same network, or automatically falls back to an end-to-end encrypted relay (`relay.pocketrelay.app`) over cellular data or remote Wi-Fi with zero router or firewall setup.
 - **Built-in Demo Mode:** Try the full mobile interface with sample data without installing anything on a computer.
 

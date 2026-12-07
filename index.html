@@ -9,7 +9,7 @@
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-    <link rel="stylesheet" href="assets/styles.css?v=seo2">
+    <link rel="stylesheet" href="assets/styles.css?v=130">
 
     <!-- SITE BASE URL: https://pocketrelay.app/
          Every absolute URL in this file is inside this block (down to END SITE BASE URL).
@@ -80,14 +80,18 @@
         "https://github.com/bpollak/pocket-relay-bridge"
       ],
       "isAccessibleForFree": true,
+      "softwareVersion": "1.3.0",
       "datePublished": "2026-11-24",
-      "dateModified": "2026-12-06",
+      "dateModified": "2026-12-07",
       "featureList": [
-        "Real-time streaming chat with Google Antigravity on your computer",
+        "Real-time streaming chat with Google Antigravity, Markdown tables, syntax-highlighted code blocks, and one-tap copy",
         "One-line status strip with Float showing what the agent is doing",
-        "Approve or deny shell commands and file edits before they run",
-        "Answer agent questions and send prompts by typing, attaching files, or Voice Mode",
-        "Review file diffs, artifacts, and terminals from iPhone or iPad",
+        "Approve or deny shell commands and file edits before they run, with confirmation on high-risk Always Allow actions",
+        "Clipboard photo paste, image attachment previews, per-chat drafts, inline dictation, and queued follow-ups while the agent runs",
+        "Hands-free Voice Mode with auto-send on pause and spoken replies",
+        "Detachable scrolling with a jump-to-bottom pill and automatic follow-up replies when background tasks finish",
+        "Edge-swipe sidebar with Needs Attention, Running, and Pinned conversation grouping",
+        "Review file diffs, artifacts, and terminals from the Inspector on iPhone or iPad",
         "Works directly on local Wi-Fi or remotely over mobile data via end-to-end encrypted relay",
         "2-step setup with open-source Pocket Relay Bridge and QR code pairing",
         "No accounts, no ads, no analytics, and a built-in demo mode"
@@ -150,7 +154,7 @@
           "name": "What can I do in Pocket Relay for Antigravity?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Chat with your coding agent as replies stream in, check a one-line status strip with Float, approve or deny commands and file edits, answer agent questions, inspect file changes and terminals, switch projects and AI models, and dictate prompts with Voice Mode."
+            "text": "Chat with your coding agent as replies stream in with Markdown tables and syntax-highlighted code, paste photos from your clipboard, queue follow-up prompts while the agent is still running, check a one-line status strip with Float, approve or deny commands and file edits, inspect diffs and terminals in the Inspector, switch projects and AI models, and talk hands-free in Voice Mode."
           }
         },
         {
@@ -196,7 +200,7 @@
       <section class="hero on-dark">
         <div class="shell hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Now on the App Store · Free</p>
+            <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Version 1.3 on the App Store · Free</p>
             <h1>Connect your phone to Google Antigravity on your computer.</h1>
             <p class="lede">Pocket Relay is a native iPhone and iPad app that pairs with the Google Antigravity app on your Mac, Windows PC or Linux computer. Follow your agent as it works, approve or deny its actions, and answer its questions, without sitting at your desk.</p>
             <div class="cta-row"><a class="soon-pill" href="https://apps.apple.com/us/app/pocket-relay-for-antigravity/id6837743748">Download on the App Store</a><a class="button ghost" href="setup/">Set up in 2 steps</a></div><p class="cta-note">For iPhone and iPad (iOS or iPadOS 26 or later). Works with Google Antigravity on your Mac, Windows PC or Linux computer, plus a free helper you install there in one command.</p>
@@ -239,15 +243,33 @@
             <h2>You stay in control.</h2>
             <p class="lede">When the agent needs permission, the status strip says “Needs your approval” and the request appears as a card. You decide before a command runs or a file changes.</p>
             <div class="points">
-              <div class="needs-you"><h3>Deny, Allow Once or Always</h3><p>Three buttons on each approval card. The card shows what the agent wants to do, for example the command it wants to run.</p></div>
-              <div><h3>Answer its questions</h3><p>When the agent asks you something, reply from the app.</p></div>
-              <div><h3>Review file changes</h3><p>Look over the changes the agent made to your files.</p></div>
+              <div class="needs-you"><h3>Deny, Allow Once or Always</h3><p>Three buttons on each approval card. High-risk actions ask you to confirm before turning on Always Allow.</p></div>
+              <div><h3>Answer and queue follow-ups</h3><p>Reply when the agent asks a question, or queue your next prompt while it is still running.</p></div>
+              <div><h3>Review diffs in the Inspector</h3><p>Inspect changed files, artifacts, and line numbers without cluttering the chat stream.</p></div>
               <div><h3>Watch terminals</h3><p>Follow the terminals on your computer from your device.</p></div>
             </div>
-            <p class="aside-note">You can also switch projects and models, and dictate with Voice Mode.</p>
+            <p class="aside-note">You can also switch projects and models, paste photos from your clipboard, and talk hands-free with Voice Mode.</p>
           </div>
           <div class="feature-visual">
             <div class="phone"><picture><source type="image/webp" srcset="assets/screen-approval-real.webp"><img src="assets/screen-approval-real.png" width="736" height="1600" loading="lazy" decoding="async" alt="Pocket Relay chat screen during a real test run. The status strip reads Needs your approval, Tap to jump to it. An approval card shows the command cd bridge and .venv/bin/pytest -v with three buttons: Deny, Allow Once and Always."></picture></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="whats-new" class="band white">
+        <div class="shell">
+          <div class="whats-new-head">
+            <p class="eyebrow">What’s new in 1.3</p>
+            <h2>Built for steering real sessions from your phone.</h2>
+            <p class="lede">Version 1.3 updates the chat, composer, voice, and sidebar so steering long runs on a phone takes less tapping.</p>
+          </div>
+          <div class="whats-new-grid">
+            <div><h3>Tables, code, and message actions</h3><p>Read Markdown tables and syntax-highlighted code blocks with one-tap copy, plus quick actions to copy, read aloud, regenerate, or share a reply.</p></div>
+            <div><h3>Paste photos and queue follow-ups</h3><p>Paste images straight from your clipboard, preview attachments, keep per-chat drafts, dictate inline, and queue your next message while the agent runs.</p></div>
+            <div><h3>Read while it works</h3><p>Scroll up mid-turn without getting pulled back down. Tap the jump-to-bottom pill when you are ready to catch up.</p></div>
+            <div><h3>Hands-free Voice Mode</h3><p>Speak and pause to send automatically, with replies read aloud alongside Float.</p></div>
+            <div><h3>Attention-first navigation</h3><p>Edge-swipe to open the sidebar on iPhone, with conversations grouped by Needs Attention, Running, and Pinned.</p></div>
+            <div><h3>Safer approvals and background replies</h3><p>High-risk actions confirm before Always Allow, and background tasks stream their follow-up message automatically when they finish.</p></div>
           </div>
         </div>
       </section>
@@ -319,7 +341,7 @@
           <p class="eyebrow">At a glance &amp; FAQ</p>
           <h2>Common questions about Pocket Relay for Antigravity.</h2>
           <dl class="quick-facts" aria-label="Pocket Relay specifications">
-            <div><dt>App Store name</dt><dd>Pocket Relay for Antigravity</dd></div>
+            <div><dt>App Store name</dt><dd>Pocket Relay for Antigravity (v1.3.0)</dd></div>
             <div><dt>Mobile platforms</dt><dd>iPhone and iPad (iOS / iPadOS 26+)</dd></div>
             <div><dt>Desktop support</dt><dd>Google Antigravity (<code>agy</code>) on macOS, Windows, and Linux</dd></div>
             <div><dt>Connection</dt><dd>Direct on local Wi&#8209;Fi; end-to-end encrypted relay on mobile data</dd></div>
@@ -332,7 +354,7 @@
             <details><summary>Does Pocket Relay work away from home on mobile data or different Wi&#8209;Fi?</summary><p>Yes. On the same Wi&#8209;Fi, Pocket Relay connects directly to your computer. Away from home or on mobile data, it connects through an end-to-end encrypted relay using keys exchanged only through your pairing QR code, with no router or firewall setup needed.</p></details>
             <details><summary>What platforms and computers does Pocket Relay support?</summary><p>The Pocket Relay mobile app runs on iPhone and iPad with iOS or iPadOS 26 or later. The free, open-source Pocket Relay Bridge runs on macOS, Windows, and Linux alongside Google Antigravity and its <code>agy</code> command-line tool. Your computer must stay on, awake, and connected to the internet.</p></details>
             <details><summary>What is Pocket Relay Bridge and is it open source?</summary><p>Pocket Relay Bridge is a lightweight companion service that runs on your computer to connect your phone to Google Antigravity and adds a Pocket Relay pairing panel inside Antigravity. Its full source code and install scripts are open source on GitHub at <a href="https://github.com/bpollak/pocket-relay-bridge">github.com/bpollak/pocket-relay-bridge</a>.</p></details>
-            <details><summary>What can I do in Pocket Relay for Antigravity?</summary><p>Chat with your coding agent as replies stream in, check a one-line status strip with Float, approve or deny commands and file edits, answer agent questions, inspect file changes and terminals, switch projects and AI models, and dictate prompts with Voice Mode.</p></details>
+            <details><summary>What can I do in Pocket Relay for Antigravity?</summary><p>Chat with your coding agent as replies stream in with Markdown tables and syntax-highlighted code, paste photos from your clipboard, queue follow-up prompts while the agent is still running, check a one-line status strip with Float, approve or deny commands and file edits, inspect diffs and terminals in the Inspector, switch projects and AI models, and talk hands-free in Voice Mode.</p></details>
             <details><summary>Where do my prompts, code, and files go?</summary><p>Pocket Relay connects only to computers you pair: directly on your Wi&#8209;Fi, or through an end-to-end encrypted relay when you are away. The relay cannot read what passes through and stores nothing. The developer does not receive or store your prompts, files, or voice. Your computer&#x27;s agent sends prompts to the AI model providers configured there.</p></details>
             <details><summary>Is Pocket Relay made by Google?</summary><p>No. Pocket Relay is an independent app developed by Brett Pollak. It is not affiliated with, endorsed by, or sponsored by Google. Google and Antigravity are trademarks of Google LLC.</p></details>
             <details><summary>Is Pocket Relay free, and can I try it without a computer?</summary><p>Yes. Pocket Relay is free on the App Store for iPhone and iPad with no accounts, subscriptions, or in-app purchases. A built-in demo mode lets you try the app with sample data before pairing a computer.</p></details>
